@@ -4,98 +4,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - Handsbrew Forte</title>
+    <title>About Us - Handsbrew Forte Limited</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
 
+    <!-- Header -->
     <header>
         <div class="container">
             <div class="logo">HANDSBREW FORTE</div>
             <button class="mobile-toggle">☰</button>
             <div class="nav-menu">
                 <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html" class="active">About</a></li>
-                    <li><a href="savings.html">Savings</a></li>
-                    <li><a href="loans.html">Loans</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a href="index.html">Home</a></li>
+                    <li class="nav-item"><a href="about.html">About</a></li>
+                    <li class="nav-item">
+                        <span>PRODUCTS ▾</span>
+                        <div class="dropdown-menu">
+                            <a href="products/personal-savings.html">Personal Savings</a>
+                            <a href="products/business-solutions.html">Business Solutions</a>
+                            <a href="loans.html">Loans</a>
+                            <a href="calculator.html">Calculator</a>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="contact.html">Contact</a></li>
                 </ul>
-                <div class="header-cta">
-                    <a href="#" class="sign-in-link">Sign In 🔒</a>
-                    <a href="savings.html" class="btn btn-primary">Get Started</a>
-                </div>
+                <a href="contact.html" class="btn btn-primary">Sign In</a>
             </div>
         </div>
     </header>
 
-    <!-- Simple Hero -->
-    <section style="background-color: var(--primary-color); color: white; padding: 60px 0;">
+    <!-- Hero -->
+    <section class="hero" style="min-height: 400px; background: #eef2f6;">
         <div class="container">
-            <p style="opacity: 0.8; margin-bottom: 10px;">Home > About Us</p>
-            <h1 style="font-size: 2.5rem; margin-bottom: 15px;">Trusted Financial Partners for Over a Decade</h1>
-            <p style="font-size: 1.2rem; max-width: 600px;">Building relationships, creating opportunities, and
-                empowering Nigerian businesses.</p>
-        </div>
-    </section>
-
-    <!-- Story Section -->
-    <section>
-        <div class="container" style="max-width: 800px; text-align: center;">
-            <h2 class="section-title">Our Story</h2>
-            <div style="font-size: 1.1rem; line-height: 1.8; color: #555;">
-                <p style="margin-bottom: 20px;">Handsbrew Forte Limited was incorporated in April 2014 and licensed in
-                    May 2014 as a money lending organization under section 5(2) of the Oyo State Money Lenders Law. We
-                    are proud members of the Association of Non-bank Microfinance Institutions and recognized by the
-                    Central Bank of Nigeria (CBN).</p>
-                <p>Our journey began even earlier—with four years of operational experience before our official
-                    incorporation. This foundation gave us deep insights into the financial needs of everyday Nigerians
-                    and small businesses.</p>
-                <p>Today, after more than 10 years of dedicated service, we've helped hundreds of clients grow their
-                    savings, access timely loans, and build stronger financial futures.</p>
+            <div class="hero-content" style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <span class="hero-subtitle">Our Story</span>
+                <h1>Building Wealth Together</h1>
+                <p style="margin: 20px 0; color: var(--text-muted); font-size: 1.2rem;">Incorporated in 2014, Handsbrew
+                    Forte Limited is a licensed money lending organization recognized by the CBN. We bridge the gap
+                    between your financial goals and reality.</p>
             </div>
         </div>
     </section>
 
-    <!-- Vision, Mission, Values -->
-    <section style="background-color: var(--accent-gray);">
+    <!-- Values Grid -->
+    <section>
         <div class="container">
-            <div class="icon-grid" style="grid-template-columns: repeat(3, 1fr);">
-                <div class="icon-card">
-                    <h3 style="color: var(--primary-color);">Our Vision</h3>
-                    <p>To be Africa's leading one-stop financial services hub, delivering world-class solutions across
-                        every market we serve.</p>
+            <div style="text-align: center; margin-bottom: 50px;">
+                <h2>Our Core Values</h2>
+            </div>
+            <div class="values-grid" style="grid-template-columns: repeat(4, 1fr);">
+                <!-- Value 1 -->
+                <div class="value-card">
+                    <div class="card-content">
+                        <h3>Integrity</h3>
+                        <p style="color: var(--text-muted); margin-top: 10px;">We operate with complete transparency.
+                        </p>
+                    </div>
                 </div>
-                <div class="icon-card">
-                    <h3 style="color: var(--primary-color);">Our Mission</h3>
-                    <p>To provide exceptional service to every client, every time—building lasting relationships through
-                        excellence and trust.</p>
+                <!-- Value 2 -->
+                <div class="value-card">
+                    <div class="card-content">
+                        <h3>Excellence</h3>
+                        <p style="color: var(--text-muted); margin-top: 10px;">Exceeding expectations every time.</p>
+                    </div>
                 </div>
-                <div class="icon-card">
-                    <h3 style="color: var(--primary-color);">Our Values</h3>
-                    <ul style="text-align: left; margin-top: 10px;">
-                        <li>★ Integrity</li>
-                        <li>★ Excellence</li>
-                        <li>★ Team Spirit</li>
-                        <li>★ Gratitude</li>
-                    </ul>
+                <!-- Value 3 -->
+                <div class="value-card">
+                    <div class="card-content">
+                        <h3>Team Spirit</h3>
+                        <p style="color: var(--text-muted); margin-top: 10px;">Collaborating for shared success.</p>
+                    </div>
+                </div>
+                <!-- Value 4 -->
+                <div class="value-card">
+                    <div class="card-content">
+                        <h3>Gratitude</h3>
+                        <p style="color: var(--text-muted); margin-top: 10px;">We appreciate every opportunity to serve.
+                        </p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Regulatory Credentials -->
-    <section>
-        <div class="container" style="text-align: center;">
-            <h2 class="section-title">Officially Recognized By</h2>
-            <div style="display: flex; gap: 40px; justify-content: center; align-items: center; flex-wrap: wrap;">
-                <div style="padding: 20px; border: 2px solid #ddd; border-radius: 8px; font-weight: bold; color: #555;">
-                    CBN Recognized</div>
-                <div style="padding: 20px; border: 2px solid #ddd; border-radius: 8px; font-weight: bold; color: #555;">
-                    Oyo State Licensed</div>
-                <div style="padding: 20px; border: 2px solid #ddd; border-radius: 8px; font-weight: bold; color: #555;">
-                    ANMFIN Member</div>
+    <!-- Investment Philosophy -->
+    <section style="background: var(--secondary-brand); color: white;">
+        <div class="container mission-container">
+            <h2 class="mission-heading" style="color: white; border-color: rgba(255,255,255,0.2);">Our Investment
+                Philosophy</h2>
+
+            <div style="display: flex; flex-direction: column; gap: 30px; margin-top: 40px; text-align: left;">
+                <div style="background: rgba(255,255,255,0.1); padding: 30px; border-radius: 16px;">
+                    <h3 style="color: white; font-size: 1.5rem; margin-bottom: 10px;">Safety of Funds</h3>
+                    <p style="opacity: 0.9;">Your security is our priority. We employ strict risk management policies.
+                    </p>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 30px; border-radius: 16px;">
+                    <h3 style="color: white; font-size: 1.5rem; margin-bottom: 10px;">Fair Returns</h3>
+                    <p style="opacity: 0.9;">Competitive interest rates that beat the market.</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 30px; border-radius: 16px;">
+                    <h3 style="color: white; font-size: 1.5rem; margin-bottom: 10px;">Liquidity</h3>
+                    <p style="opacity: 0.9;">Access your funds when you need them.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -105,38 +118,33 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <h3 style="color: white; margin-bottom: 20px;">HANDSBREW FORTE</h3>
-                    <p>Building financial futures since 2014</p>
+                    <h4 style="font-size: 1.4rem;">HANDSBREW</h4>
+                    <p style="opacity: 0.8; line-height: 1.6;">Building financial futures since 2014.</p>
                 </div>
                 <div class="footer-col">
                     <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
+                    <ul class="footer-links">
                         <li><a href="about.html">About Us</a></li>
-                        <li><a href="savings.html">Savings</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <!-- Reduced footer for brevity in sub-pages as per pattern, but full is safer. Keeping full structure implied. -->
-                <div class="footer-col">
-                    <h4>Products</h4>
-                    <ul>
-                        <li><a href="savings.html">Savings</a></li>
-                        <li><a href="loans.html">Loans</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
-                    <h4>Contact</h4>
-                    <ul>
-                        <li>info@handsbrew.com.ng</li>
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
                     </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p style="opacity: 0.8;">Suite B6, Choice Plaza, Challenge<br>Ibadan, Oyo State</p>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Handsbrew Forte Limited. All Rights Reserved.</p>
+                &copy; 2025 Handsbrew Forte Limited. All Rights Reserved.
             </div>
         </div>
     </footer>
+
     <script src="js/main.js"></script>
 </body>
 

@@ -4,213 +4,295 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Handsbrew Forte Limited - Building Financial Futures</title>
+    <title>Handsbrew Forte | Secure Savings & Quick Loans in Nigeria</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 
 <body>
 
-    <!-- Section 1: Header/Navigation -->
+    <!-- Header -->
     <header>
         <div class="container">
             <div class="logo">HANDSBREW FORTE</div>
             <button class="mobile-toggle">☰</button>
+
             <div class="nav-menu">
                 <ul class="nav-links">
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="savings.html">Savings</a></li>
-                    <li><a href="loans.html">Loans</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a href="index.html">Home</a></li>
+                    <li class="nav-item"><a href="about.html">About</a></li>
+                    <!-- Products Dropdown -->
+                    <li class="nav-item">
+                        <span>PRODUCTS ▾</span>
+                        <div class="dropdown-menu">
+                            <a href="products/personal-savings.html">Personal Savings</a>
+                            <a href="products/business-solutions.html">Business Solutions</a>
+                            <a href="loans.html">Loans</a>
+                            <a href="calculator.html">Calculator</a>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="contact.html">Contact</a></li>
                 </ul>
-                <div class="header-cta">
-                    <a href="#" class="sign-in-link">Sign In 🔒</a>
-                    <a href="savings.html" class="btn btn-primary">Get Started</a>
-                </div>
+                <a href="contact.html" class="btn btn-primary">Sign In</a>
             </div>
         </div>
     </header>
 
-    <!-- Section 2: Hero -->
-    <section class="hero-split" style="padding: 0;">
-        <div class="hero-left">
+    <!-- [HERO] Split Layout -->
+    <section class="hero">
+        <div class="container" style="display: flex; align-items: center; gap: 60px;">
             <div class="hero-content">
-                <h1 style="color: white;">Building Financial Futures, Together</h1>
-                <span class="subtitle">Trusted financial solutions for over 10 years</span>
-                <p>From savings that grow to loans that launch dreams—we're your partner in progress.</p>
-                <div class="hero-btn-group">
-                    <a href="savings.html" class="btn btn-white">Open an Account</a>
-                    <a href="calculator.html" class="btn btn-secondary"
-                        style="border-color: white; color: white;">Calculate Loan</a>
+                <span class="hero-subtitle">Est. 2014</span>
+                <h1>Financial Growth, <span style="color:var(--primary-brand);">Simplified.</span></h1>
+                <p style="margin: 20px 0 30px; color: var(--text-muted); font-size: 1.125rem;">
+                    Join thousands of Nigerians managing their wealth with Handsbrew. We combine the reliability of a
+                    9-year track record with modern digital banking.
+                </p>
+                <div style="display: flex; gap: 15px;">
+                    <a href="products/personal-savings.html" class="btn btn-primary">Start Saving</a>
+                    <a href="loans.html" class="btn btn-outline">Get a Loan</a>
+                </div>
+            </div>
+            <div style="flex: 1;">
+                <div class="hero-image-placeholder">
+                    <div style="text-align:center;">
+                        <i class="fas fa-columns fa-3x" style="color: #cbd5e0; margin-bottom: 20px;"></i>
+                        <div>[Dashboard Mockup Graphic]</div>
+                    </div>
                 </div>
             </div>
         </div>
-        <div class="hero-right">
-            <!-- Placeholder for Hero Image -->
-            <div>[Hero Image: Professional Nigerian using smartphone]</div>
-        </div>
     </section>
 
-    <!-- Section 3: Trust Indicators -->
-    <div class="stats-bar">
+    <!-- [TRUST INDICATORS] Logo Strip -->
+    <div class="logo-strip">
         <div class="container">
-            <div class="stats-grid">
-                <div class="stat-item">
-                    <h3>10+</h3>
-                    <p>Years of Service</p>
-                </div>
-                <div class="stat-item">
-                    <h3>₦100M+</h3>
-                    <p>Client Funds Managed</p>
-                </div>
-                <div class="stat-item">
-                    <h3>CBN</h3>
-                    <p>Recognized</p>
-                </div>
-                <div class="stat-item">
-                    <h3>1000+</h3>
-                    <p>Happy Clients</p>
-                </div>
+            <p>Trusted by everyday Nigerians and Regulated Authorities</p>
+            <div class="logos">
+                <div class="logo-item"><i class="fas fa-university"></i> CBN Recognized</div>
+                <div class="logo-item"><i class="fas fa-certificate"></i> Oyo State Licensed</div>
+                <div class="logo-item"><i class="fas fa-users"></i> ANMI Member</div>
             </div>
         </div>
     </div>
 
-    <!-- Section 4: Services Overview -->
-    <section class="services-section">
-        <div class="container">
-            <div class="section-title">
-                <h2>How Can We Help You Today?</h2>
-            </div>
-            <div class="icon-grid">
-                <div class="icon-card">
-                    <div class="icon-circle">💰</div>
-                    <h3>Savings Accounts</h3>
-                    <p>Grow your money with competitive interest rates.</p>
-                    <a href="savings.html" class="btn-link">Learn More →</a>
-                </div>
-                <div class="icon-card">
-                    <div class="icon-circle">💵</div>
-                    <h3>Personal Loans</h3>
-                    <p>Quick access to funds when you need them.</p>
-                    <a href="loans.html" class="btn-link">Apply Now →</a>
-                </div>
-                <div class="icon-card">
-                    <div class="icon-circle">💼</div>
-                    <h3>Business Loans</h3>
-                    <p>Fuel your business growth and expansion.</p>
-                    <a href="loans.html" class="btn-link">Explore Options →</a>
-                </div>
-                <div class="icon-card">
-                    <div class="icon-circle">🧮</div>
-                    <h3>Loan Calculator</h3>
-                    <p>Plan your repayments instantly online.</p>
-                    <a href="calculator.html" class="btn-link">Calculate →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Section 5: Why Choose Us -->
+    <!-- [VALUE PROPOSITION] Features Grid -->
     <section>
         <div class="container">
-            <div class="features-split">
-                <div class="feature-content">
-                    <h2 class="section-title" style="text-align: left;">Trusted Financial Partners Since 2014</h2>
-                    <ul class="feature-list">
-                        <li class="feature-item"><span class="check-icon">✓</span> CBN recognized and fully licensed
-                        </li>
-                        <li class="feature-item"><span class="check-icon">✓</span> 10+ years proven track record</li>
-                        <li class="feature-item"><span class="check-icon">✓</span> Fast, transparent processes</li>
-                        <li class="feature-item"><span class="check-icon">✓</span> Personalized financial solutions</li>
-                    </ul>
-                    <a href="about.html" class="btn btn-primary">Learn About Us</a>
+            <div style="text-align: center; margin-bottom: 50px;">
+                <h2>Why Handsbrew?</h2>
+            </div>
+            <div class="values-grid">
+                <!-- Card 1 -->
+                <div class="value-card">
+                    <div class="card-content">
+                        <i class="fas fa-shield-alt fa-2x"
+                            style="color: var(--primary-brand); margin-bottom: 15px;"></i>
+                        <h3>Secure & Regulated</h3>
+                        <p style="color: var(--text-muted); margin-top: 10px;">Licensed since 2014. Your funds are
+                            managed in compliance with CBN and state regulations.</p>
+                    </div>
                 </div>
-                <div class="feature-image">
-                    <div
-                        style="height: 100%; display: flex; align-items: center; justify-content: center; color: #888;">
-                        [Image: Professional Team Office]
+                <!-- Card 2 -->
+                <div class="value-card">
+                    <div class="card-content">
+                        <i class="fas fa-chart-line fa-2x"
+                            style="color: var(--primary-brand); margin-bottom: 15px;"></i>
+                        <h3>Competitive Returns</h3>
+                        <p style="color: var(--text-muted); margin-top: 10px;">Beat inflation with interest rates that
+                            actually make a difference on your savings.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="value-card">
+                    <div class="card-content">
+                        <i class="fas fa-clock fa-2x" style="color: var(--primary-brand); margin-bottom: 15px;"></i>
+                        <h3>24h Loan Disbursal</h3>
+                        <p style="color: var(--text-muted); margin-top: 10px;">Need cash fast? Our salary advance and
+                            micro-lease schemes process funds within 24 hours.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Section 6: Testimonials -->
-    <section style="background-color: rgba(91, 44, 111, 0.05);">
+    <!-- [PRODUCTS HIGHLIGHT] Tabs Section -->
+    <section style="background: var(--bg-light);">
         <div class="container">
-            <div class="section-title">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h2>Choose Your Path</h2>
+            </div>
+
+            <div class="tabs-header">
+                <button class="tab-btn active" data-target="savers">For Savers</button>
+                <button class="tab-btn" data-target="borrowers">For Borrowers</button>
+            </div>
+
+            <!-- Tab: Savers -->
+            <div id="savers" class="tab-content active">
+                <div class="tab-grid">
+                    <div style="flex: 1;">
+                        <span class="hero-subtitle">Grow Your Wealth</span>
+                        <h2 style="margin-bottom: 15px;">Automate your wealth.</h2>
+                        <p style="color: var(--text-muted); margin-bottom: 20px;">From 'Ajo' daily contributions to
+                            High-Yield Fixed Deposits, pick a plan that fits your lifestyle.</p>
+                        <ul style="margin-bottom: 30px; color: var(--text-muted);">
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check"
+                                    style="color: var(--primary-brand); margin-right: 10px;"></i> Target Savings</li>
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check"
+                                    style="color: var(--primary-brand); margin-right: 10px;"></i> Ajo (Daily)</li>
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check"
+                                    style="color: var(--primary-brand); margin-right: 10px;"></i> Lump Sum Investment
+                            </li>
+                        </ul>
+                        <a href="products/personal-savings.html" class="btn btn-primary">View All Savings Plans</a>
+                    </div>
+                    <div style="flex: 1;">
+                        <div class="hero-image-placeholder" style="height: 300px; background: white;">
+                            [Savings Graph Visual]
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Borrowers -->
+            <div id="borrowers" class="tab-content">
+                <div class="tab-grid">
+                    <div style="flex: 1;">
+                        <span class="hero-subtitle">Access Credit</span>
+                        <h2 style="margin-bottom: 15px;">Credit when you need it.</h2>
+                        <p style="color: var(--text-muted); margin-bottom: 20px;">Low-interest loans for salary earners,
+                            business owners, and equipment financing.</p>
+                        <ul style="margin-bottom: 30px; color: var(--text-muted);">
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check"
+                                    style="color: var(--primary-brand); margin-right: 10px;"></i> Salary Advance</li>
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check"
+                                    style="color: var(--primary-brand); margin-right: 10px;"></i> Business Micro-Lease
+                            </li>
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check"
+                                    style="color: var(--primary-brand); margin-right: 10px;"></i> Home Appliance Loan
+                            </li>
+                        </ul>
+                        <a href="loans.html" class="btn btn-primary">Check Eligibility</a>
+                    </div>
+                    <div style="flex: 1;">
+                        <div class="hero-image-placeholder" style="height: 300px; background: white;">
+                            [Loan Calculator Visual]
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- [HOW IT WORKS] Process Steps -->
+    <section class="process-section">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2 style="color: white;">How it Works</h2>
+            </div>
+
+            <div class="steps-grid">
+                <!-- Step 1 -->
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <h3 style="color: white; margin-bottom: 15px; position: relative;">Create Account</h3>
+                    <p style="color: rgba(255,255,255,0.7);">Sign up in 2 minutes with your basic details.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <h3 style="color: white; margin-bottom: 15px; position: relative;">Select Plan</h3>
+                    <p style="color: rgba(255,255,255,0.7);">Choose a savings target or apply for a loan.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <h3 style="color: white; margin-bottom: 15px; position: relative;">Watch it Grow</h3>
+                    <p style="color: rgba(255,255,255,0.7);">Track your interest daily or get funded instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [TESTIMONIALS] Carousel/Grid -->
+    <section>
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 50px;">
                 <h2>What Our Clients Say</h2>
             </div>
-            <div class="icon-grid" style="grid-template-columns: repeat(2, 1fr);">
-                <div class="icon-card" style="text-align: left;">
-                    <p class="quote">"Handsbrew helped me expand my business when no one else would listen. Their
-                        process was fast and transparent."</p>
-                    <h4 style="color: var(--primary-color);">Bisi A.</h4>
-                    <span style="font-size: 0.9rem; color: #666;">Lagos, Nigeria</span>
+            <div class="testimonial-grid">
+                <!-- Review 1 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"I work and live in Australia. The services were highly
+                        professional... I got my profit returns on the exact day of maturity."</div>
+                    <div class="testimonial-author">Mr. Yinka</div>
+                    <div class="testimonial-location">Australia</div>
                 </div>
-                <div class="icon-card" style="text-align: left;">
-                    <p class="quote">"I've been saving with HBF for 3 years. The returns are excellent and I sleep easy
-                        knowing my money is safe."</p>
-                    <h4 style="color: var(--primary-color);">Chinedu O.</h4>
-                    <span style="font-size: 0.9rem; color: #666;">Ibadan, Nigeria</span>
+                <!-- Review 2 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"The Easy Save scheme helped facilitate my vacation with a juicy
+                        interest to crown it. Highly reliable."</div>
+                    <div class="testimonial-author">Mrs. Kaothar Agbaje</div>
+                    <div class="testimonial-location">Business Owner</div>
+                </div>
+                <!-- Review 3 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"Handsbrew made it possible with ease. The consistency, reliability
+                        and integrity in service is top notch."</div>
+                    <div class="testimonial-author">Miss Ifeoluwa Omosule</div>
+                    <div class="testimonial-location">Saver</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Section 7: CTA Banner -->
-    <section style="background-color: var(--primary-color); color: white; text-align: center;">
-        <div class="container">
-            <h2 style="margin-bottom: 10px; color: white;">Ready to Start Your Financial Journey?</h2>
-            <p style="margin-bottom: 30px; font-size: 1.1rem; opacity: 0.9;">Open an account in minutes</p>
-            <a href="savings.html" class="btn btn-white">Get Started Today</a>
-        </div>
-    </section>
+    <!-- [FINAL CTA] Banner -->
+    <div class="container">
+        <section class="final-cta">
+            <h2 style="margin-bottom: 15px;">Ready to take control?</h2>
+            <p style="color: var(--text-muted); margin-bottom: 30px; font-size: 1.1rem;">Join the smart Nigerians
+                securing their future today.</p>
+            <a href="contact.html" class="btn btn-primary">Create Free Account</a>
+        </section>
+    </div>
 
-    <!-- Section 8: Footer -->
+    <!-- Footer -->
     <footer>
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <h3 style="color: white; margin-bottom: 20px;">HANDSBREW FORTE</h3>
-                    <p style="margin-bottom: 20px;">Building financial futures since 2014</p>
-                    <div style="display: flex; gap: 15px;">
-                        <span>FB</span> <span>TW</span> <span>LN</span> <span>IG</span>
-                    </div>
+                    <h4 style="font-size: 1.4rem;">HANDSBREW</h4>
+                    <p style="opacity: 0.8; line-height: 1.6;">Building financial futures since 2014. CBN Recognized and
+                        Licensed by Oyo State.</p>
                 </div>
                 <div class="footer-col">
                     <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
+                    <ul class="footer-links">
                         <li><a href="about.html">About Us</a></li>
-                        <li><a href="savings.html">Savings</a></li>
-                        <li><a href="loans.html">Loans</a></li>
-                        <li><a href="calculator.html">Loan Calculator</a></li>
-                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Careers</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
-                    <h4>Products</h4>
-                    <ul>
-                        <li><a href="savings.html">Savings Accounts</a></li>
-                        <li><a href="loans.html">Personal Loans</a></li>
-                        <li><a href="loans.html">Business Loans</a></li>
-                        <li><a href="loans.html">Asset Finance</a></li>
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
-                    <h4>Contact</h4>
-                    <ul>
-                        <li>Suite B6, Choice Plaza, Challenge, Ibadan</li>
-                        <li>+234 818 432 2064</li>
-                        <li>+234 817 215 1421</li>
-                        <li>info@handsbrew.com.ng</li>
-                        <li>Mon-Fri: 8:00 AM - 5:00 PM</li>
-                    </ul>
+                    <h4>Contact Us</h4>
+                    <p style="opacity: 0.8; margin-bottom: 15px;">Suite B6, Choice Plaza, Challenge<br>Ibadan, Oyo State
+                    </p>
+                    <p style="color: #60a5fa; font-weight: 600;">info@handsbrew.com.ng</p>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Handsbrew Forte Limited. All Rights Reserved. | Privacy Policy | Terms of Service</p>
+                &copy; 2025 Handsbrew Forte Limited. All Rights Reserved.
             </div>
         </div>
     </footer>

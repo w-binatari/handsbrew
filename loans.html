@@ -4,92 +4,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Loans - Handsbrew Forte</title>
+    <title>Loans & Credit - Handsbrew Forte Limited</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
 
+    <!-- Header -->
     <header>
         <div class="container">
             <div class="logo">HANDSBREW FORTE</div>
             <button class="mobile-toggle">☰</button>
             <div class="nav-menu">
                 <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="savings.html">Savings</a></li>
-                    <li><a href="loans.html" class="active">Loans</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a href="index.html">Home</a></li>
+                    <li class="nav-item"><a href="about.html">About</a></li>
+                    <li class="nav-item">
+                        <span>PRODUCTS ▾</span>
+                        <div class="dropdown-menu">
+                            <a href="products/personal-savings.html">Personal Savings</a>
+                            <a href="products/business-solutions.html">Business Solutions</a>
+                            <a href="loans.html">Loans</a>
+                            <a href="calculator.html">Calculator</a>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="contact.html">Contact</a></li>
                 </ul>
-                <div class="header-cta">
-                    <a href="#" class="sign-in-link">Sign In 🔒</a>
-                    <a href="savings.html" class="btn btn-primary">Get Started</a>
-                </div>
+                <a href="contact.html" class="btn btn-primary">Sign In</a>
             </div>
         </div>
     </header>
 
     <!-- Hero -->
-    <section style="background-color: var(--primary-color); color: white; text-align: center; padding: 80px 0;">
+    <section class="hero" style="min-height: 400px; background: #eef2f6;">
         <div class="container">
-            <h1 style="font-size: 3rem; margin-bottom: 15px;">Access Funds When You Need Them</h1>
-            <p style="font-size: 1.2rem;">Quick, affordable loans to fuel your ambitions</p>
+            <div class="hero-content">
+                <span class="hero-subtitle">Credit Facilities</span>
+                <h1>Loans & Credit</h1>
+                <p style="margin: 20px 0; color: var(--text-muted); font-size: 1.2rem;">Quick access to funds when you
+                    need them most.</p>
+                <div
+                    style="background: white; padding: 20px; border-radius: 8px; border-left: 4px solid var(--accent-red);">
+                    <strong>Requirements:</strong> Must be 18-60 years old, employed or in business for 5+ years, and
+                    provide a guarantor.
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- Loan Types -->
+    <!-- Loans Grid -->
     <section>
         <div class="container">
-            <h2 class="section-title">Choose Your Loan</h2>
-            <div class="icon-grid" style="grid-template-columns: repeat(3, 1fr);">
-                <div class="icon-card">
-                    <h3>Personal Loans</h3>
-                    <p>For household needs, school fees, or personal projects.</p>
-                    <a href="contact.html" class="btn btn-secondary">Apply Now</a>
-                </div>
-                <div class="icon-card">
-                    <h3>Business Loans</h3>
-                    <p>Expand your inventory, buy equipment, or boost cash flow.</p>
-                    <a href="contact.html" class="btn btn-secondary">Apply Now</a>
-                </div>
-                <div class="icon-card">
-                    <h3>Emergency Loans</h3>
-                    <p>Fast cash for unexpected situations when time matters.</p>
-                    <a href="contact.html" class="btn btn-secondary">Apply Now</a>
-                </div>
-            </div>
-        </div>
-    </section>
+            <div class="values-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
 
-    <!-- How It Works -->
-    <section style="background-color: var(--accent-gray);">
-        <div class="container">
-            <h2 class="section-title">How It Works</h2>
-            <div class="icon-grid">
-                <div class="icon-card">
-                    <div class="icon-circle">1</div>
-                    <h3>Calculate</h3>
-                    <p>Use our online tool to check repayments.</p>
+                <!-- Salary Advance -->
+                <div class="value-card">
+                    <div class="card-content">
+                        <h3>Salary Advance</h3>
+                        <p class="tagline"
+                            style="color: var(--primary-brand); font-weight: 600; font-size: 0.9rem; margin-bottom: 10px;">
+                            INSTANT CASH</p>
+                        <p style="color: var(--text-muted); margin-bottom: 20px;">For confirmed employees. Get funds
+                            within 24 hours of documentation. Max tenure of 9 months.</p>
+                        <a href="contact.html?type=salary" class="btn btn-outline" style="width: 100%;">Apply Now</a>
+                    </div>
                 </div>
-                <div class="icon-card">
-                    <div class="icon-circle">2</div>
-                    <h3>Apply</h3>
-                    <p>Submit your application in minutes.</p>
+
+                <!-- Easy Save Credit -->
+                <div class="value-card">
+                    <div class="card-content">
+                        <h3>Easy Save Credit</h3>
+                        <p class="tagline"
+                            style="color: var(--primary-brand); font-weight: 600; font-size: 0.9rem; margin-bottom: 10px;">
+                            DOUBLE YOUR POWER</p>
+                        <p style="color: var(--text-muted); margin-bottom: 20px;">Existing account holders can qualify
+                            for a credit facility of up to 200% of their total savings.</p>
+                        <a href="contact.html?type=easy-save" class="btn btn-outline" style="width: 100%;">Apply Now</a>
+                    </div>
                 </div>
-                <div class="icon-card">
-                    <div class="icon-circle">3</div>
-                    <h3>Approval</h3>
-                    <p>Get approved within 24 hours.</p>
+
+                <!-- Home Appliance -->
+                <div class="value-card">
+                    <div class="card-content">
+                        <h3>Home Appliance Finance</h3>
+                        <p class="tagline"
+                            style="color: var(--primary-brand); font-weight: 600; font-size: 0.9rem; margin-bottom: 10px;">
+                            UPGRADE YOUR HOME</p>
+                        <p style="color: var(--text-muted); margin-bottom: 20px;">Pick appliances from accredited
+                            dealers and pay us back in 3 convenient installments.</p>
+                        <a href="contact.html?type=appliance" class="btn btn-outline" style="width: 100%;">Apply Now</a>
+                    </div>
                 </div>
-                <div class="icon-card">
-                    <div class="icon-circle">4</div>
-                    <h3>Receive</h3>
-                    <p>Funds disbursed to your account.</p>
+
+                <!-- Micro Lease -->
+                <div class="value-card">
+                    <div class="card-content">
+                        <h3>Micro Lease Scheme</h3>
+                        <p class="tagline"
+                            style="color: var(--primary-brand); font-weight: 600; font-size: 0.9rem; margin-bottom: 10px;">
+                            ASSET ACQUISITION</p>
+                        <p style="color: var(--text-muted); margin-bottom: 20px;">For artisans to acquire tools,
+                            motorcycles, or machines. You pay 30% equity, we cover the rest.</p>
+                        <a href="contact.html?type=lease" class="btn btn-outline" style="width: 100%;">Apply Now</a>
+                    </div>
                 </div>
-            </div>
-            <div style="text-align: center; margin-top: 40px;">
-                <a href="calculator.html" class="btn btn-primary">Go to Loan Calculator</a>
+
             </div>
         </div>
     </section>
@@ -97,11 +116,35 @@
     <!-- Footer -->
     <footer>
         <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 style="font-size: 1.4rem;">HANDSBREW</h4>
+                    <p style="opacity: 0.8; line-height: 1.6;">Building financial futures since 2014.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p style="opacity: 0.8;">Suite B6, Choice Plaza, Challenge<br>Ibadan, Oyo State</p>
+                </div>
+            </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Handsbrew Forte Limited. All Rights Reserved.</p>
+                &copy; 2025 Handsbrew Forte Limited. All Rights Reserved.
             </div>
         </div>
     </footer>
+
     <script src="js/main.js"></script>
 </body>
 
