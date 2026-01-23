@@ -13,30 +13,64 @@
 
 <body>
 
-    <!-- Header -->
+    <!-- Header: Floating Pill -->
     <header>
-        <div class="container">
+        <div class="nav-pill">
             <div class="logo">HANDSBREW FORTE</div>
-            <button class="mobile-toggle">☰</button>
 
-            <div class="nav-menu">
-                <ul class="nav-links">
-                    <li class="nav-item"><a href="index.html">Home</a></li>
-                    <li class="nav-item"><a href="about.html">About</a></li>
-                    <!-- Products Dropdown -->
-                    <li class="nav-item">
-                        <span>PRODUCTS ▾</span>
-                        <div class="dropdown-menu">
-                            <a href="products/personal-savings.html">Personal Savings</a>
-                            <a href="products/business-solutions.html">Business Solutions</a>
-                            <a href="loans.html">Loans</a>
-                            <a href="calculator.html">Calculator</a>
-                        </div>
-                    </li>
-                    <li class="nav-item"><a href="contact.html">Contact</a></li>
-                </ul>
-                <a href="contact.html" class="btn btn-primary">Sign In</a>
+            <ul class="nav-links">
+                <li class="nav-item"><a href="index.html">Home</a></li>
+                <li class="nav-item"><a href="about.html">About</a></li>
+
+                <!-- Application Dropdown -->
+                <li class="nav-item">
+                    <span>Application</span> <i class="fas fa-chevron-down arrow-v"></i>
+                    <div class="dropdown-menu">
+                        <a href="application/loan.html">Loan Application</a>
+                        <a href="application/savings.html">Savings Application</a>
+                        <a href="application/mandate.html">Setup Direct Debit Mandate</a>
+                    </div>
+                </li>
+
+                <!-- Savings Dropdown -->
+                <li class="nav-item">
+                    <span>Savings</span> <i class="fas fa-chevron-down arrow-v"></i>
+                    <div class="dropdown-menu" style="min-width: 320px;">
+                        <a href="savings.html#ajo">Ajo with Handsbrew</a>
+                        <a href="savings.html#easy-save">Easy Save</a>
+                        <a href="savings.html#fly">Fly with Ease</a>
+                        <a href="savings.html#bond">Employer & Employee's Bond</a>
+                        <a href="savings.html#payroll">Payroll Savings Scheme</a>
+                        <a href="savings.html#school">School with Ease</a>
+                        <a href="savings.html#empowerment">Empowerment Daily Savings</a>
+                        <a href="savings.html#lump-sum">Lump Sum Investment</a>
+                        <a href="savings.html#freedom">Freedom Savings Scheme</a>
+                        <a href="savings.html#target">Target Savings</a>
+                    </div>
+                </li>
+
+                <!-- Loan Dropdown -->
+                <li class="nav-item">
+                    <span>Loan</span> <i class="fas fa-chevron-down arrow-v"></i>
+                    <div class="dropdown-menu">
+                        <a href="loans.html#salary">HBF Salary Advance</a>
+                        <a href="loans.html#appliance">Home Appliance Finance</a>
+                        <a href="loans.html#lease">HBF Micro Lease Scheme</a>
+                        <a href="loans.html#overdraft">Temporary Overdraft</a>
+                    </div>
+                </li>
+
+                <li class="nav-item"><a href="contact.html">Contact Us</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <!-- Search Icon placeholder if needed -->
+                <!-- <i class="fas fa-search" style="color: var(--secondary-brand); cursor: pointer; margin-right: 10px;"></i> -->
+                <a href="calculator.html" class="btn-calc">Loan Calculator</a>
+                <a href="application/loan.html" class="btn-apply">Apply for Loan</a>
             </div>
+
+            <button class="mobile-toggle" style="color: var(--secondary-brand);">☰</button>
         </div>
     </header>
 
@@ -47,19 +81,19 @@
                 <span class="hero-subtitle">Est. 2014</span>
                 <h1>Financial Growth, <span style="color:var(--primary-brand);">Simplified.</span></h1>
                 <p style="margin: 20px 0 30px; color: var(--text-muted); font-size: 1.125rem;">
-                    Join thousands of Nigerians managing their wealth with Handsbrew. We combine the reliability of a
-                    9-year track record with modern digital banking.
+                    We make it easy to save securely and borrow responsibly. Join thousands of Nigerians moving their
+                    finances forward.
                 </p>
                 <div style="display: flex; gap: 15px;">
-                    <a href="products/personal-savings.html" class="btn btn-primary">Start Saving</a>
-                    <a href="loans.html" class="btn btn-outline">Get a Loan</a>
+                    <a href="application/savings.html" class="btn btn-primary">Start Saving</a>
+                    <a href="application/loan.html" class="btn btn-outline">Apply for Loan</a>
                 </div>
             </div>
             <div style="flex: 1;">
                 <div class="hero-image-placeholder">
                     <div style="text-align:center;">
-                        <i class="fas fa-columns fa-3x" style="color: #cbd5e0; margin-bottom: 20px;"></i>
-                        <div>[Dashboard Mockup Graphic]</div>
+                        <i class="fas fa-chart-pie fa-3x" style="color: #cbd5e0; margin-bottom: 20px;"></i>
+                        <div>[Growth Visualization]</div>
                     </div>
                 </div>
             </div>
@@ -118,76 +152,6 @@
         </div>
     </section>
 
-    <!-- [PRODUCTS HIGHLIGHT] Tabs Section -->
-    <section style="background: var(--bg-light);">
-        <div class="container">
-            <div style="text-align: center; margin-bottom: 40px;">
-                <h2>Choose Your Path</h2>
-            </div>
-
-            <div class="tabs-header">
-                <button class="tab-btn active" data-target="savers">For Savers</button>
-                <button class="tab-btn" data-target="borrowers">For Borrowers</button>
-            </div>
-
-            <!-- Tab: Savers -->
-            <div id="savers" class="tab-content active">
-                <div class="tab-grid">
-                    <div style="flex: 1;">
-                        <span class="hero-subtitle">Grow Your Wealth</span>
-                        <h2 style="margin-bottom: 15px;">Automate your wealth.</h2>
-                        <p style="color: var(--text-muted); margin-bottom: 20px;">From 'Ajo' daily contributions to
-                            High-Yield Fixed Deposits, pick a plan that fits your lifestyle.</p>
-                        <ul style="margin-bottom: 30px; color: var(--text-muted);">
-                            <li style="margin-bottom: 10px;"><i class="fas fa-check"
-                                    style="color: var(--primary-brand); margin-right: 10px;"></i> Target Savings</li>
-                            <li style="margin-bottom: 10px;"><i class="fas fa-check"
-                                    style="color: var(--primary-brand); margin-right: 10px;"></i> Ajo (Daily)</li>
-                            <li style="margin-bottom: 10px;"><i class="fas fa-check"
-                                    style="color: var(--primary-brand); margin-right: 10px;"></i> Lump Sum Investment
-                            </li>
-                        </ul>
-                        <a href="products/personal-savings.html" class="btn btn-primary">View All Savings Plans</a>
-                    </div>
-                    <div style="flex: 1;">
-                        <div class="hero-image-placeholder" style="height: 300px; background: white;">
-                            [Savings Graph Visual]
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Tab: Borrowers -->
-            <div id="borrowers" class="tab-content">
-                <div class="tab-grid">
-                    <div style="flex: 1;">
-                        <span class="hero-subtitle">Access Credit</span>
-                        <h2 style="margin-bottom: 15px;">Credit when you need it.</h2>
-                        <p style="color: var(--text-muted); margin-bottom: 20px;">Low-interest loans for salary earners,
-                            business owners, and equipment financing.</p>
-                        <ul style="margin-bottom: 30px; color: var(--text-muted);">
-                            <li style="margin-bottom: 10px;"><i class="fas fa-check"
-                                    style="color: var(--primary-brand); margin-right: 10px;"></i> Salary Advance</li>
-                            <li style="margin-bottom: 10px;"><i class="fas fa-check"
-                                    style="color: var(--primary-brand); margin-right: 10px;"></i> Business Micro-Lease
-                            </li>
-                            <li style="margin-bottom: 10px;"><i class="fas fa-check"
-                                    style="color: var(--primary-brand); margin-right: 10px;"></i> Home Appliance Loan
-                            </li>
-                        </ul>
-                        <a href="loans.html" class="btn btn-primary">Check Eligibility</a>
-                    </div>
-                    <div style="flex: 1;">
-                        <div class="hero-image-placeholder" style="height: 300px; background: white;">
-                            [Loan Calculator Visual]
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
     <!-- [HOW IT WORKS] Process Steps -->
     <section class="process-section">
         <div class="container">
@@ -199,66 +163,24 @@
                 <!-- Step 1 -->
                 <div class="step-card">
                     <div class="step-number">01</div>
-                    <h3 style="color: white; margin-bottom: 15px; position: relative;">Create Account</h3>
+                    <h3 style="color: white; margin-bottom: 15px;">Create Account</h3>
                     <p style="color: rgba(255,255,255,0.7);">Sign up in 2 minutes with your basic details.</p>
                 </div>
                 <!-- Step 2 -->
                 <div class="step-card">
                     <div class="step-number">02</div>
-                    <h3 style="color: white; margin-bottom: 15px; position: relative;">Select Plan</h3>
+                    <h3 style="color: white; margin-bottom: 15px;">Select Plan</h3>
                     <p style="color: rgba(255,255,255,0.7);">Choose a savings target or apply for a loan.</p>
                 </div>
                 <!-- Step 3 -->
                 <div class="step-card">
                     <div class="step-number">03</div>
-                    <h3 style="color: white; margin-bottom: 15px; position: relative;">Watch it Grow</h3>
+                    <h3 style="color: white; margin-bottom: 15px;">Watch it Grow</h3>
                     <p style="color: rgba(255,255,255,0.7);">Track your interest daily or get funded instantly.</p>
                 </div>
             </div>
         </div>
     </section>
-
-    <!-- [TESTIMONIALS] Carousel/Grid -->
-    <section>
-        <div class="container">
-            <div style="text-align: center; margin-bottom: 50px;">
-                <h2>What Our Clients Say</h2>
-            </div>
-            <div class="testimonial-grid">
-                <!-- Review 1 -->
-                <div class="testimonial-card">
-                    <div class="testimonial-quote">"I work and live in Australia. The services were highly
-                        professional... I got my profit returns on the exact day of maturity."</div>
-                    <div class="testimonial-author">Mr. Yinka</div>
-                    <div class="testimonial-location">Australia</div>
-                </div>
-                <!-- Review 2 -->
-                <div class="testimonial-card">
-                    <div class="testimonial-quote">"The Easy Save scheme helped facilitate my vacation with a juicy
-                        interest to crown it. Highly reliable."</div>
-                    <div class="testimonial-author">Mrs. Kaothar Agbaje</div>
-                    <div class="testimonial-location">Business Owner</div>
-                </div>
-                <!-- Review 3 -->
-                <div class="testimonial-card">
-                    <div class="testimonial-quote">"Handsbrew made it possible with ease. The consistency, reliability
-                        and integrity in service is top notch."</div>
-                    <div class="testimonial-author">Miss Ifeoluwa Omosule</div>
-                    <div class="testimonial-location">Saver</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- [FINAL CTA] Banner -->
-    <div class="container">
-        <section class="final-cta">
-            <h2 style="margin-bottom: 15px;">Ready to take control?</h2>
-            <p style="color: var(--text-muted); margin-bottom: 30px; font-size: 1.1rem;">Join the smart Nigerians
-                securing their future today.</p>
-            <a href="contact.html" class="btn btn-primary">Create Free Account</a>
-        </section>
-    </div>
 
     <!-- Footer -->
     <footer>
@@ -274,7 +196,7 @@
                     <ul class="footer-links">
                         <li><a href="about.html">About Us</a></li>
                         <li><a href="contact.html">Contact Us</a></li>
-                        <li><a href="#">Careers</a></li>
+                        <li><a href="application/loan.html">Apply Now</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
