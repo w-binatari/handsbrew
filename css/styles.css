@@ -3,12 +3,19 @@
 :root {
     /* Brand Colors */
     --primary-brand: #0066CC;
-    /* Blue */
-    --secondary-brand: #223A5E;
-    /* Dark Blue */
+    /* Action Blue */
+    --secondary-brand: #203A5F;
+    /* Handsbrew Navy */
     --accent-red: #8B0000;
-    /* Dark Red */
-    --bg-light: #F5F7FA;
+    /* Mission Red */
+
+    /* Backgrounds */
+    --bg-light: #F8F9FA;
+    /* Off-White */
+    --bg-dark-section: #0F172A;
+    /* Deep Midnight */
+
+    /* Text */
     --text-dark: #1A202C;
     --text-light: #FFFFFF;
     --text-muted: #4A5568;
@@ -131,26 +138,27 @@ header {
 
 .nav-pill {
     background: #FFFFFF;
-    /* max-width: 1400px; */
-    /* User said 1400px or 90-95% */
-    width: 95%;
-    max-width: 1200px;
-    /* Keeping it reasonable for standard screens */
+    width: 98%;
+    max-width: 1900px;
+    /* Nearly full width */
     margin: 0 auto;
-    border-radius: 50px;
-    padding: 12px 32px;
+    border-radius: 999px;
+    /* Fully rounded pill */
+    padding: 0 40px;
+    /* Horizontal padding, height handles vertical */
     display: flex;
     justify-content: space-between;
     align-items: center;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
     pointer-events: auto;
-    /* Re-enable clicks */
     border: 1px solid rgba(0, 0, 0, 0.05);
-    height: 80px;
+    height: 100px;
+    /* Increased height */
 }
 
 .logo {
-    font-size: 1.2rem;
+    font-size: 1.4rem;
+    /* Slightly larger logo for bigger bar */
     font-weight: 800;
     color: var(--secondary-brand);
     letter-spacing: -0.5px;
@@ -160,26 +168,25 @@ header {
 
 .nav-links {
     display: flex;
-    gap: 32px;
-    /* Generous spacing as requested */
+    gap: 40px;
     align-items: center;
     margin: 0 40px;
-    /* Spacing from logo and buttons */
     flex-grow: 1;
     justify-content: center;
-    /* Center the links if desired, or flex-start */
 }
 
 .nav-item {
     position: relative;
-    font-size: 15px;
+    font-size: 16px;
+    /* Slightly larger text */
     font-weight: 500;
     color: var(--secondary-brand);
-    /* Dark Navy */
     cursor: pointer;
     display: flex;
     align-items: center;
     gap: 4px;
+    white-space: nowrap;
+    /* Prevent wrapping */
 }
 
 .nav-item a {
@@ -324,8 +331,14 @@ header {
 }
 
 /* --- Sections --- */
+/* --- Sections --- */
 section {
     padding: 80px 0;
+}
+
+.section-midnight {
+    background-color: var(--bg-dark-section);
+    color: var(--text-light);
 }
 
 .section-mission {
